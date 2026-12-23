@@ -1,0 +1,7 @@
+*.o
+*.so
+*.import.scm
+*.link
+*.build.sh
+*.install.sh
+*.static.o
